@@ -1,0 +1,7 @@
+nro_factura,Producto,Precio Unitario,Cantidad,Total
+FAC-0001,Archivador,150.0,6,900.0
+FAC-0001,Cajonera Móvil,90.0,3,270.0
+FAC-0001,Lámpara de Escritorio,45.0,2,90.0
+FAC-0002,Archivador,150.0,2,300.0
+FAC-0003,Archivador,150.0,7,1050.0
+FAC-0004,Mesa,200.0,2,400.0
